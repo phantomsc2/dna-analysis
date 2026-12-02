@@ -79,6 +79,9 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
+# Harvard Dataverse downloads
+/resources/datasets/akbari-et-al-2026-directional-selection/
+
 # IPython
 profile_default/
 ipython_config.py
@@ -186,12 +189,18 @@ dmypy.json
 # Cython debug symbols
 cython_debug/
 
-# PyCharm
-#   JetBrains specific template is maintained in a separate JetBrains.gitignore that can
-#   be found at https://github.com/github/gitignore/blob/main/Global/JetBrains.gitignore
-#   and can be added to the global gitignore or merged into this file.  For a more nuclear
-#   option (not recommended) you can uncomment the following to ignore the entire idea folder.
-# .idea/
+# JetBrains IDEs / PyCharm local settings and generated files
+/.idea/workspace.xml
+/.idea/tasks.xml
+/.idea/usage.statistics.xml
+/.idea/dictionaries/
+/.idea/shelf/
+/.idea/markdown.xml
+/.idea/contentModel.xml
+/.idea/dataSources.local.xml
+/.idea/httpRequests/
+http-client.private.env.json
+*.iws
 
 # Abstra
 #   Abstra is an AI-powered process automation framework.
