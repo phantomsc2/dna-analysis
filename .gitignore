@@ -13,6 +13,7 @@ develop-eggs/
 dist/
 downloads/
 eggs/
+resources/
 .eggs/
 lib/
 lib64/
@@ -79,8 +80,10 @@ target/
 # Jupyter Notebook
 .ipynb_checkpoints
 
-# Harvard Dataverse downloads
+# Published dataset downloads
 /resources/datasets/akbari-et-al-2026-directional-selection/
+/resources/datasets/allen-ancient-dna-resource-v66-p1/
+/resources/datasets/euroevol-neolithic-europe/
 
 # IPython
 profile_default/

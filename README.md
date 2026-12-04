@@ -9,6 +9,7 @@ Run `uv sync --inexact --group notebook` to install the package in editable mode
 - `notebooks/directional_selection.ipynb` summarizes the shape, missing values, and basic descriptive statistics of the published selection table.
 - `notebooks/sample_locations.ipynb` maps the ancient individuals in Supplementary Table 1 using published coordinates and counts by study region.
 - `notebooks/sample_variants.ipynb` previews called alternate variants for a chosen PLINK2 sample ID and can export the complete list as a TSV. On Windows x64, run `./scripts/install_pgenlib_windows.ps1` after `uv sync` to install the reader in `.venv`.
+- `notebooks/site_region_timeline.ipynb` compares published genetic sample dates with calibrated EUROEVOL dates by country and site, with links back to the original records and studies.
 
 ## Data
 
@@ -30,3 +31,9 @@ Keep the three files together in `AncientDNA_plus_EUR1KG_plink2/` inside the dat
 | [`.pgen`](https://dataverse.harvard.edu/file.xhtml?fileId=13415552&version=4.0) | 13415552 | 26,300,030,448 | `c9e587230d9bdc8ace0ca1b043294a7c` |
 | [`.psam`](https://dataverse.harvard.edu/file.xhtml?fileId=13415494&version=4.0) | 13415494 | 221,391 | `787717246189699bec4b12a34884992a` |
 | [`.pvar`](https://dataverse.harvard.edu/file.xhtml?fileId=13415518&version=4.0) | 13415518 | 1,700,215,110 | `766f95a7311f7dee4a47b86f01038ec8` |
+
+### Timeline sources
+
+- `resources/datasets/allen-ancient-dna-resource-v66-p1/` holds the [AADR v66.p1 1240K annotation](https://dataverse.harvard.edu/file.xhtml?fileId=13994515).
+- `resources/datasets/akbari-et-al-2026-directional-selection/ancestry/` holds the V4 [three-way](https://dataverse.harvard.edu/file.xhtml?fileId=13596744&version=4.0) and [four-way](https://dataverse.harvard.edu/file.xhtml?fileId=13596745&version=4.0) qpAdm tables.
+- `resources/datasets/euroevol-neolithic-europe/` holds the original [EUROEVOL CSVs and field definitions](https://discovery.ucl.ac.uk/id/eprint/1469811/). The timeline combines `CommonSites`, `CommonPhases`, and `C14Samples` and uses the IntCal20 curve bundled with [IOSACal](https://c14.iosa.it/en/stable/).
